@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Grid Page</title>
+  <link rel="stylesheet" href="css/second.css">
+  <style>
+    body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.navbar {
+  background: #1e1e1e;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto;
+  gap: 20px;
+  padding: 20px;
+}
+
+.hero {
+  grid-column: 1 / 4;
+  background: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 50px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.8em;
+}
+
+.about, .projects, .contact {
+  background: #f2f2f2;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Fixed footer */
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #1e1e1e;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+.main-content img {
+  display: block;
+  margin-top: 15px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="second.html">Professional Page</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="grid-container">
+    <section class="hero">Welcome to My Professional Page</section>
+    <section class="about">About Section</section>
+    <section class="projects">Projects Section</section>
+    <section class="contact">Contact Info</section>
+  </div>
+
+  <main class="main-content">
+  <h1>Welcome to My Home Page</h1>
+  <p>This is the main section of my website.</p>
+  <img src="Images/OIP.jpg" alt="Home Page Image" width="400">
+</main>
+
+
+  <footer class="footer">© 2025 My Website</footer>
+
+</body>
+</html>
